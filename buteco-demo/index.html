@@ -3,21 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Buteco | Rodízio, Drinks e Música ao Vivo</title>
+  <title>Buteco Maraponga | Rodízio, Happy Hour e Música ao Vivo</title>
+  <meta name="description" content="Buteco Maraponga: rodízio de espetinhos, happy hour, drinks, música ao vivo e ambiente para reunir os amigos em Fortaleza." />
+  <meta property="og:title" content="Buteco Maraponga" />
+  <meta property="og:description" content="Rodízio, happy hour, música ao vivo e aquele clima perfeito para reunir a galera." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/buteco-google.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="header" id="topo">
     <nav class="nav">
-      <a class="logo" href="#topo">Buteco<span>Bar & Grill</span></a>
-      <button class="menu-btn" aria-label="Abrir menu">☰</button>
+      <a class="logo" href="#topo" aria-label="Buteco Maraponga">
+        <img class="logo-img" src="assets/logo-buteco.png" alt="Logo Buteco Maraponga">
+        <span class="logo-text">Buteco<small>Maraponga</small></span>
+      </a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <div class="nav-links">
         <a href="#rodizio">Rodízio</a>
+        <a href="#happy-hour">Happy Hour</a>
         <a href="#cardapio">Cardápio</a>
-        <a href="#eventos">Eventos</a>
         <a href="#aniversario">Aniversário</a>
         <a href="#contato">Contato</a>
       </div>
@@ -26,72 +34,113 @@
 
   <main>
     <section class="hero">
-      <div class="hero-bg"></div>
+      <div class="hero-media reveal">
+        <img src="assets/buteco-google.jpg" alt="Ambiente do Buteco Maraponga">
+      </div>
       <div class="hero-content reveal">
-        <span class="badge">Aberto hoje • Música ao vivo • Estacionamento</span>
+        <img class="hero-logo" src="assets/logo-buteco.png" alt="Buteco Maraponga">
+        <span class="badge">Rodízio • Happy Hour • Música ao vivo</span>
         <h1>O ponto de encontro da Maraponga.</h1>
-        <p>Rodízio, happy hour, drinks especiais e música ao vivo em um ambiente perfeito para reunir os amigos e aproveitar a noite.</p>
+        <p>Drinks gelados, espetinhos, petiscos e aquele clima descontraído para reunir os amigos, comemorar aniversários e aproveitar a noite.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="https://wa.me/5585999999999" target="_blank">Reservar pelo WhatsApp</a>
-          <a class="btn secondary" href="#cardapio">Ver cardápio</a>
-        </div>
-        <div class="rating">
-          <strong>4,7 ★</strong>
-          <span>Mais de 5 mil avaliações no Google</span>
+          <a class="btn primary" href="https://wa.me/5585999999999?text=Olá! Gostaria de mais informações sobre o Buteco Maraponga." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <a class="btn secondary" href="#rodizio">Ver rodízio</a>
         </div>
       </div>
     </section>
 
-    <section class="section stats reveal">
-      <article><strong>Rodízio</strong><span>Toda terça-feira</span></article>
-      <article><strong>Rodízio</strong><span>Espetinhos e acompanhamentos</span></article>
-      <article><strong>Happy Hour</strong><span>Todos os dias</span></article>
-      <article><strong>Grupos</strong><span>Aniversários e confraternizações</span></article>
+    <section class="quick-info section reveal" aria-label="Destaques do Buteco">
+      <article>
+        <strong>Rodízio</strong>
+        <span>Toda terça-feira</span>
+      </article>
+      <article>
+        <strong>Happy Hour</strong>
+        <span>Todos os dias</span>
+      </article>
+      <article>
+        <strong>Música ao vivo</strong>
+        <span>Noites especiais</span>
+      </article>
+      <article>
+        <strong>Grupos</strong>
+        <span>Aniversários e resenhas</span>
+      </article>
     </section>
 
-    <section class="section split" id="rodizio">
-      <div class="text reveal">
+    <section class="section rodizio" id="rodizio">
+      <div class="section-title reveal">
         <span class="eyebrow">Especial da casa</span>
         <h2>Toda terça é dia de rodízio.</h2>
-        <p>Carne do sol, frango com bacon, linguiça toscana, pão de alho, baião e acompanhamentos por um valor que já virou tradição na região.</p>
-        <ul class="checks">
-          <li>Espetinhos variados</li>
-          <li>Guarnições da casa</li>
-          <li>Drinks, cervejas e caipirinhas</li>
-          <li>Reservas para grupos</li>
-        </ul>
+        <p>Espetinhos variados, acompanhamentos e o clima perfeito para juntar a mesa e aproveitar sem pressa.</p>
       </div>
-      <div class="photo-grid reveal">
-        <img src="assets/cardapio-1.jpg" alt="Pratos e bebidas do Buteco">
-        <img src="assets/cardapio-2.jpg" alt="Cardápio do Buteco">
+      <div class="rodizio-content">
+        <div class="offer-card reveal">
+          <span class="offer-label">Toda terça</span>
+          <h3>Rodízio Buteco</h3>
+          <p class="price">R$ 25,90 <small>por pessoa</small></p>
+          <ul>
+            <li>Carne do sol</li>
+            <li>Frango com bacon</li>
+            <li>Coração de frango</li>
+            <li>Linguiça toscana</li>
+            <li>Pão de alho</li>
+            <li>Baião, farofa, vinagrete e macaxeira</li>
+          </ul>
+          <a class="btn primary" href="https://wa.me/5585999999999?text=Olá! Gostaria de saber mais sobre o rodízio do Buteco Maraponga." target="_blank" rel="noopener">Perguntar sobre o rodízio</a>
+        </div>
+        <div class="image-stack reveal">
+          <img src="assets/cardapio-1.jpg" alt="Pratos e bebidas do Buteco Maraponga">
+          <img src="assets/cardapio-2.jpg" alt="Cardápio e pratos do Buteco Maraponga">
+        </div>
+      </div>
+    </section>
+
+    <section class="section happy" id="happy-hour">
+      <div class="happy-box reveal">
+        <div>
+          <span class="eyebrow">Happy Hour</span>
+          <h2>Drinks, cerveja gelada e petiscos para compartilhar.</h2>
+          <p>Um ambiente leve, movimentado e descontraído para começar a noite, encontrar os amigos ou esticar a resenha depois do trabalho.</p>
+        </div>
+        <div class="mini-cards">
+          <article><strong>Drinks</strong><span>Caipirinhas e especiais da casa</span></article>
+          <article><strong>Petiscos</strong><span>Opções para dividir na mesa</span></article>
+          <article><strong>Clima</strong><span>Música, movimento e boas conversas</span></article>
+        </div>
       </div>
     </section>
 
     <section class="section menu" id="cardapio">
       <div class="section-title reveal">
         <span class="eyebrow">Cardápio</span>
-        <h2>Destaques mais pedidos</h2>
-        <p>Uma prévia dos sabores que fazem sucesso no Buteco.</p>
+        <h2>Sabores que combinam com mesa cheia.</h2>
+        <p>Do rodízio aos drinks, o Buteco tem opções para quem quer comer bem, beber gelado e aproveitar a noite.</p>
+        <div class="menu-actions reveal">
+          <a class="btn primary" href="https://www.instagram.com/buteco_maraponga/" target="_blank" rel="noopener">Ver novidades no Instagram</a>
+          <a class="btn secondary" href="#contato">Pedir informações</a>
+        </div>
       </div>
       <div class="cards">
-        <article class="card reveal"><span>🥩</span><h3>Picanha Importada</h3><p>Corte suculento servido com acompanhamentos da casa.</p></article>
-        <article class="card reveal"><span>🍢</span><h3>Espetinhos Variados</h3><p>Opções para todos os gostos no clima do rodízio.</p></article>
-        <article class="card reveal"><span>🍤</span><h3>Camarão</h3><p>Perfeito para dividir na mesa com os amigos.</p></article>
-        <article class="card reveal"><span>🍹</span><h3>Caipirinha</h3><p>Drink gelado para acompanhar a noite.</p></article>
+        <article class="card reveal"><span>🍢</span><h3>Espetinhos</h3><p>Opções variadas para curtir sozinho ou compartilhar.</p></article>
+        <article class="card reveal"><span>🍤</span><h3>Camarão</h3><p>Petiscos e pratos marcantes para dividir na mesa.</p></article>
+        <article class="card reveal"><span>🍹</span><h3>Drinks</h3><p>Caipirinhas, drinks especiais e combinações refrescantes.</p></article>
+        <article class="card reveal"><span>🍻</span><h3>Happy Hour</h3><p>Bebidas geladas e acompanhamentos para começar bem a noite.</p></article>
       </div>
     </section>
 
-    <section class="section events" id="eventos">
-      <div class="section-title reveal">
-        <span class="eyebrow">Programação</span>
-        <h2>Música ao vivo e noites especiais</h2>
-        <p>Acompanhe nossas redes sociais para conferir a programação atualizada de música ao vivo e eventos especiais.</p>
+    <section class="section music" id="eventos">
+      <div class="music-content reveal">
+        <span class="eyebrow">Noites especiais</span>
+        <h2>Música ao vivo para deixar a resenha completa.</h2>
+        <p>A programação muda ao longo da semana. Acompanhe o Instagram do Buteco para conferir atrações, promoções e novidades.</p>
+        <a class="btn secondary" href="https://www.instagram.com/buteco_maraponga/" target="_blank" rel="noopener">Ver Instagram</a>
       </div>
-      <div class="timeline reveal">
-        <div><strong>Quinta</strong><span>Voz e violão</span></div>
-        <div><strong>Sexta</strong><span>Pagode ao vivo</span></div>
-        <div><strong>Sábado</strong><span>Forró e brasilidades</span></div>
-        <div><strong>Domingo</strong><span>Rodízio em família</span></div>
+      <div class="music-card reveal">
+        <strong>Funcionamento</strong>
+        <p>Terça a sexta: 17h às 00h</p>
+        <p>Sábado e domingo: 16h às 00h45</p>
+        <small>Atrações e horários podem variar conforme a programação.</small>
       </div>
     </section>
 
@@ -99,29 +148,31 @@
       <div class="birthday-box reveal">
         <div>
           <span class="eyebrow">Comemore no Buteco</span>
-          <h2>Aniversariante do mês ganha rodízio gratuito.</h2>
-          <p>Reúna os amigos, aproveite o rodízio, os drinks e a música ao vivo para celebrar em grande estilo.</p>
+          <h2>Aniversário, confraternização ou só aquela resenha com a galera.</h2>
+          <p>Combine a ida com a galera e aproveite o clima do Buteco com drinks, petiscos, rodízio e música ao vivo.</p>
         </div>
-        <a class="btn primary" href="https://wa.me/5585999999999" target="_blank">Reservar aniversário</a>
+        <a class="btn primary" href="https://wa.me/5585999999999?text=Olá! Gostaria de informações para aniversário ou grupo no Buteco Maraponga." target="_blank" rel="noopener">Falar sobre grupos</a>
       </div>
     </section>
 
     <section class="section contact" id="contato">
       <div class="contact-card reveal">
-        <h2>Faça sua reserva</h2>
-        <p>Fale com a equipe pelo WhatsApp, veja a rota ou acompanhe as novidades nas redes sociais.</p>
+        <span class="eyebrow">Contato</span>
+        <h2>Fale com o Buteco e acompanhe as novidades.</h2>
+        <p>Chame pelo WhatsApp para tirar dúvidas, veja a rota ou acompanhe as novidades no Instagram.</p>
         <div class="contact-actions">
-          <a class="btn primary" href="https://wa.me/5585999999999" target="_blank">Chamar no WhatsApp</a>
-          <a class="btn secondary" href="https://maps.app.goo.gl/QqcXd7gmp7HwTBpb6" target="_blank">Ver rota</a>
+          <a class="btn primary" href="https://wa.me/5585999999999?text=Olá! Gostaria de mais informações sobre o Buteco Maraponga." target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn secondary" href="https://maps.app.goo.gl/QqcXd7gmp7HwTBpb6" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn secondary" href="https://www.instagram.com/buteco_maraponga/" target="_blank" rel="noopener">Instagram</a>
         </div>
       </div>
     </section>
   </main>
 
-  <a class="whatsapp" href="https://wa.me/5585999999999" target="_blank" aria-label="WhatsApp">✆</a>
+  <a class="whatsapp" href="https://wa.me/5585999999999?text=Olá! Gostaria de mais informações sobre o Buteco Maraponga." target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
 
   <footer class="footer">
-    <p>Desenvolvido por VR Web Design.</p>
+    <p>Desenvolvido por <a href="https://portifolio-vrss.netlify.app" target="_blank" rel="noopener">VR Web Design</a></p>
   </footer>
 
   <script src="js/script.js"></script>
